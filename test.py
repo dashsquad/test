@@ -6,3 +6,5 @@ for x in range(0, 101):
         print("A szam csak 4 el oszthato")
     elif x % 7 == 0:
         print("A szam csak 7 el oszthato")
+    elif x % 3 == 0:
+        print("test")
